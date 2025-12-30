@@ -1,0 +1,73 @@
+
+:host {
+    --spe-font-family: system-ui, -apple-system, sans-serif;
+    --spe-bg: #ffffff;
+    --spe-text: #111827;
+    --spe-border: #d1d5db;
+    --spe-focus: #2563eb;
+    --spe-error: #dc2626;
+    --spe-radius: 6px;
+  }
+  
+  form {
+    font-family: var(--spe-font-family);
+    background: var(--spe-bg);
+    color: var(--spe-text);
+    max-width: 360px;
+  }
+  
+  h2 {
+    margin-bottom: 12px;
+  }
+  
+  div {
+    margin-bottom: 12px;
+  }
+  
+  label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    border-radius: var(--spe-radius);
+    border: 1px solid var(--spe-border);
+    font-size: 14px;
+  }
+  
+  input:focus {
+    outline: none;
+    border-color: var(--spe-focus);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+  }
+  
+  input[aria-invalid="true"] {
+    border-color: var(--spe-error);
+  }
+  
+  span[role="alert"] {
+    color: var(--spe-error);
+    font-size: 12px;
+  }
+  
+  form button {
+    width: 100%;
+    padding: 10px;
+    border-radius: var(--spe-radius);
+    border: none;
+    background:#9ca3af;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  
+  form button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+  }
+  
+
+  
